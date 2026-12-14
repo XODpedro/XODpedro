@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/XODpedro">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=2EA44F&center=true&vCenter=true&width=620&lines=I+build+web+apps+end+to+end;Node.js+%C2%B7+SQL+%C2%B7+C%2B%2B+%C2%B7+VHDL;Wrote+a+path+tracer+from+scratch;Wrote+a+SQL+engine+from+scratch;Building+my+own+remote-desktop+app" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=2EA44F&center=true&vCenter=true&width=620&lines=I+build+web+apps+end+to+end;Node.js+%C2%B7+SQL+%C2%B7+C%2B%2B+%C2%B7+VHDL;Wrote+a+path+tracer+from+scratch;Wrote+a+SQL+engine+from+scratch;Built+my+own+remote+desktop+(WebRTC)" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -18,6 +18,7 @@
 ### 🔭 Open-source projects
 
 <p align="center">
+  <a href="https://github.com/XODpedro/Ponte"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=Ponte&theme=github_dark&hide_border=true" alt="Ponte"/></a>
   <a href="https://github.com/XODpedro/photon"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=photon&theme=github_dark&hide_border=true" alt="photon"/></a>
   <a href="https://github.com/XODpedro/minisql"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=minisql&theme=github_dark&hide_border=true" alt="minisql"/></a>
 </p>
@@ -71,25 +72,23 @@ minisql> EXPLAIN SELECT * FROM users
 </tr>
 </table>
 
-### 🏗️ Private work: architecture
+### 🌉 [Ponte](https://github.com/XODpedro/Ponte): my own remote desktop
 
-<details>
-<summary><b>🌉 Ponte</b>: my own remote-desktop app (click to expand)</summary>
-
-<br/>
-
-Full control of a computer from a phone, from anywhere, also over mobile data. Devices pair once with a one-time code. One phone can manage many computers, and each computer has exactly one phone.
+Full control of a Mac from a phone, from anywhere, without third-party apps. The server only does signalling: video and input go **peer-to-peer over WebRTC**, end-to-end encrypted.
 
 ```mermaid
 flowchart LR
-    P["📱 Phone client"] <-- "screen stream / input events" --> S["☁️ Relay server<br/>(Node.js on Render)"]
-    S <-- "screen stream / input events" --> C["💻 Desktop agent"]
-    S --- D[("Turso<br/>pairings")]
-    C -. "one-time pairing code" .-> S
+    P["📱 Phone PWA"] -- "pairing + signalling (WebSocket)" --> S["☁️ Node.js server<br/>Express · WS · Turso"]
+    M["💻 Mac agent (Electron)"] -- "pairing + signalling (WebSocket)" --> S
+    P <== "screen video + mouse/keyboard<br/>WebRTC · DTLS-SRTP" ==> M
 ```
 
-Pairings live in Turso (libSQL) instead of local SQLite, so they survive when the free-tier server sleeps.
-</details>
+- **Signed pairing:** each device makes its own ECDSA P-256 key pair, and the private key never leaves it. Both sides pin each other's public key and show a 6-digit safety code, so not even the server can step in the middle.
+- **Pairing rules:** one-time 8-character codes valid for 5 minutes. One Mac has one phone, and one phone can have many Macs.
+- **Hardening:** tokens are stored only as hashes, code guessing is rate-limited, and the Mac shows a notification when a session starts.
+- **Trackpad-style gestures** on the phone: move, click, drag, right click, scroll, pinch zoom and modifier keys.
+
+### 🏗️ Private work: architecture
 
 <details>
 <summary><b>📷 Sports photo store</b>: e-commerce with three roles (click to expand)</summary>
@@ -170,7 +169,7 @@ flowchart LR
 
 - [ ] **photon**: multiple importance sampling and OBJ mesh loading
 - [ ] **minisql**: B+tree indexes for range queries and subqueries
-- [ ] **Ponte**: lower-latency video
+- [ ] **Ponte**: multi-monitor support and audio
 
 ---
 
