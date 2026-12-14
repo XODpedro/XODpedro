@@ -181,16 +181,6 @@ flowchart LR
   <img src="https://streak-stats.demolab.com?user=XODpedro&theme=github-dark-blue&hide_border=true" alt="GitHub streak"/>
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=XODpedro&theme=github-compact&hide_border=true&area=true" alt="Activity graph"/>
-</p>
-
-### 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=XODpedro&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=7" alt="Trophies"/>
-</p>
-
 ### 🐍 Contributions
 
 <picture>
