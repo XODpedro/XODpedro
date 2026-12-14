@@ -77,3 +77,13 @@
 | **🌱 [Impacto Vivo](https://github.com/XODpedro/Impacto-Vivo)** | Public web project | JavaScript |
 
 > Most of my client work lives in private repositories. Demos available on request.
+
+### 📈 GitHub stats
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=XODpedro&show_icons=true&count_private=true&theme=github_dark&hide_border=true" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=XODpedro&layout=compact&theme=github_dark&hide_border=true" alt="Top languages"/>
+</p>
+<p>
+  <img src="https://streak-stats.demolab.com?user=XODpedro&theme=github-dark-blue&hide_border=true" alt="GitHub streak"/>
+</p>
