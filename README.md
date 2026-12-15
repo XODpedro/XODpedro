@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/XODpedro">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=2EA44F&center=true&vCenter=true&width=620&lines=I+build+web+apps+end+to+end;Node.js+%C2%B7+SQL+%C2%B7+C%2B%2B+%C2%B7+VHDL;Wrote+a+path+tracer+from+scratch;Wrote+a+SQL+engine+from+scratch;Built+my+own+remote+desktop+(WebRTC)" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=2EA44F&center=true&vCenter=true&width=620&lines=I+build+web+apps+end+to+end;Node.js+%C2%B7+SQL+%C2%B7+C%2B%2B+%C2%B7+VHDL;Wrote+a+path+tracer+from+scratch;Wrote+a+SQL+engine+from+scratch;Built+my+own+remote+desktop+(WebRTC);Built+a+Wi-Fi+lag+diagnoser" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -21,6 +21,7 @@
   <a href="https://github.com/XODpedro/Ponte"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=Ponte&theme=github_dark&hide_border=true" alt="Ponte"/></a>
   <a href="https://github.com/XODpedro/photon"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=photon&theme=github_dark&hide_border=true" alt="photon"/></a>
   <a href="https://github.com/XODpedro/minisql"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=minisql&theme=github_dark&hide_border=true" alt="minisql"/></a>
+  <a href="https://github.com/XODpedro/pulse-test"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=pulse-test&theme=github_dark&hide_border=true" alt="Pulse Test"/></a>
 </p>
 
 <table>
@@ -87,6 +88,26 @@ flowchart LR
 - **Pairing rules:** one-time 8-character codes valid for 5 minutes. One Mac has one phone, and one phone can have many Macs.
 - **Hardening:** tokens are stored only as hashes, code guessing is rate-limited, and the Mac shows a notification when a session starts.
 - **Trackpad-style gestures** on the phone: move, click, drag, right click, scroll, pinch zoom and modifier keys.
+
+### 📡 [Pulse Test](https://github.com/XODpedro/pulse-test): why is my Wi-Fi lagging?
+
+A desktop app for Windows, macOS and Linux (Electron) that tells you **what** is making your connection lag, not just how fast it is. It also has a simple PC benchmark.
+
+- Reads signal, band, channel and nearby networks straight from the OS (`netsh`, `system_profiler`, `nmcli`) and suggests the least crowded channel
+- Splits latency into **PC → router** and **router → internet**, so you know if it's your Wi-Fi or your provider
+- Measures **bufferbloat** (ping while the line is busy) and catches apps using bandwidth in the background
+- Benchmark in worker threads: single and multi-core CPU, memory bandwidth, disk
+- No admin rights, no accounts, no tracking · releases built by GitHub Actions
+
+```text
+Diagnosis: Something on this PC is eating your bandwidth
+
+Download   0.0 Mb/s     Signal  -69 dBm · ch 3 · 2.4 GHz
+Upload     0.6 Mb/s     DNS     6078 ms
+
+- [bad]  This PC is using 50.0 Mb/s in the background
+  → Pause or close: epicgameslauncher, steam, gamingservices
+```
 
 ### 🏗️ Private work: architecture
 
@@ -170,6 +191,7 @@ flowchart LR
 - [ ] **photon**: multiple importance sampling and OBJ mesh loading
 - [ ] **minisql**: B+tree indexes for range queries and subqueries
 - [ ] **Ponte**: multi-monitor support and audio
+- [ ] **Pulse Test**: code-signed builds and per-app bandwidth on Windows
 
 ---
 
