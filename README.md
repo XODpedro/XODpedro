@@ -118,29 +118,10 @@ Measures the machine and gives one score (1000 = typical recent laptop).
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-```text
-Diagnosis: Something on this PC
-is eating your bandwidth
-
-- [bad] This PC is using 50 Mb/s
-  in the background
-  → Pause or close: epicgameslauncher,
-    steam, gamingservices
-```
-
+<a href="https://github.com/XODpedro/pulse-test"><img src="https://raw.githubusercontent.com/XODpedro/pulse-test/main/docs/windows-network.png" width="100%" alt="Pulse Test network diagnosis"/></a>
 </td>
 <td width="50%" valign="top">
-
-```text
-849 Pulse points · Average
-
-Processor · 1 core       795
-Processor · all cores    597
-Memory  (6.3 GB/s)       904
-Disk    (675 MB/s)      1209
-```
-
+<a href="https://github.com/XODpedro/pulse-test"><img src="https://raw.githubusercontent.com/XODpedro/pulse-test/main/docs/windows-computer.png" width="100%" alt="Pulse Test PC benchmark"/></a>
 </td>
 </tr>
 </table>
