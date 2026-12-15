@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/XODpedro">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=2EA44F&center=true&vCenter=true&width=620&lines=I+build+web+apps+end+to+end;Node.js+%C2%B7+SQL+%C2%B7+C%2B%2B+%C2%B7+VHDL;Wrote+a+path+tracer+from+scratch;Wrote+a+SQL+engine+from+scratch;Built+my+own+remote+desktop+(WebRTC);Built+a+Wi-Fi+lag+diagnoser" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=2EA44F&center=true&vCenter=true&width=620&lines=I+build+web+apps+end+to+end;Node.js+%C2%B7+SQL+%C2%B7+C%2B%2B+%C2%B7+VHDL;Wrote+a+path+tracer+from+scratch;Wrote+a+SQL+engine+from+scratch;Built+my+own+remote+desktop+(WebRTC);Built+a+Wi-Fi+and+PC+benchmark+tool" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -89,25 +89,61 @@ flowchart LR
 - **Hardening:** tokens are stored only as hashes, code guessing is rate-limited, and the Mac shows a notification when a session starts.
 - **Trackpad-style gestures** on the phone: move, click, drag, right click, scroll, pinch zoom and modifier keys.
 
-### 📡 [Pulse Test](https://github.com/XODpedro/pulse-test): why is my Wi-Fi lagging?
+### 📡 [Pulse Test](https://github.com/XODpedro/pulse-test): network diagnosis + PC benchmark
 
-A desktop app for Windows, macOS and Linux (Electron) that tells you **what** is making your connection lag, not just how fast it is. It also has a simple PC benchmark.
+A desktop app for Windows, macOS and Linux (Electron) with two tools, one button each. No admin rights, no accounts, no tracking · releases built by GitHub Actions.
 
-- Reads signal, band, channel and nearby networks straight from the OS (`netsh`, `system_profiler`, `nmcli`) and suggests the least crowded channel
-- Splits latency into **PC → router** and **router → internet**, so you know if it's your Wi-Fi or your provider
-- Measures **bufferbloat** (ping while the line is busy) and catches apps using bandwidth in the background
-- Benchmark in worker threads: single and multi-core CPU, memory bandwidth, disk
-- No admin rights, no accounts, no tracking · releases built by GitHub Actions
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🌐 Network test
+Tells you **what** is making your connection lag, not just how fast it is.
+
+- Signal, band, channel and nearby networks from the OS (`netsh`, `system_profiler`, `nmcli`), plus the least crowded channel
+- Latency split into **PC → router** and **router → internet**: your Wi-Fi or your provider?
+- **Bufferbloat** (ping while the line is busy) and apps using bandwidth in the background
+
+</td>
+<td width="50%" valign="top">
+
+#### 🖥️ PC benchmark
+Measures the machine and gives one score (1000 = typical recent laptop).
+
+- **CPU** single and multi-core, run in worker threads
+- **Memory** bandwidth
+- **Disk** sequential write and 4K random IOPS
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ```text
-Diagnosis: Something on this PC is eating your bandwidth
+Diagnosis: Something on this PC
+is eating your bandwidth
 
-Download   0.0 Mb/s     Signal  -69 dBm · ch 3 · 2.4 GHz
-Upload     0.6 Mb/s     DNS     6078 ms
-
-- [bad]  This PC is using 50.0 Mb/s in the background
-  → Pause or close: epicgameslauncher, steam, gamingservices
+- [bad] This PC is using 50 Mb/s
+  in the background
+  → Pause or close: epicgameslauncher,
+    steam, gamingservices
 ```
+
+</td>
+<td width="50%" valign="top">
+
+```text
+849 Pulse points · Average
+
+Processor · 1 core       795
+Processor · all cores    597
+Memory  (6.3 GB/s)       904
+Disk    (675 MB/s)      1209
+```
+
+</td>
+</tr>
+</table>
 
 ### 🏗️ Private work: architecture
 
