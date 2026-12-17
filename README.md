@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/XODpedro">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=2EA44F&center=true&vCenter=true&width=620&lines=I+build+web+apps+end+to+end;Node.js+%C2%B7+SQL+%C2%B7+C%2B%2B+%C2%B7+VHDL;Wrote+a+path+tracer+from+scratch;Wrote+a+SQL+engine+from+scratch;Built+my+own+remote+desktop+(WebRTC);Built+a+Wi-Fi+and+PC+benchmark+tool" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=2EA44F&center=true&vCenter=true&width=620&lines=I+build+web+apps+end+to+end;Node.js+%C2%B7+SQL+%C2%B7+C%2B%2B+%C2%B7+VHDL;Wrote+a+path+tracer+from+scratch;Wrote+a+SQL+engine+from+scratch;Built+my+own+remote+desktop+(WebRTC);Built+a+Wi-Fi+and+PC+benchmark+tool;Built+AirDrop+for+every+OS+and+phone" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -18,11 +18,28 @@
 ### 🔭 Open-source projects
 
 <p align="center">
+  <a href="https://github.com/XODpedro/landrop"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=landrop&theme=github_dark&hide_border=true" alt="LAN Drop"/></a>
   <a href="https://github.com/XODpedro/Ponte"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=Ponte&theme=github_dark&hide_border=true" alt="Ponte"/></a>
   <a href="https://github.com/XODpedro/photon"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=photon&theme=github_dark&hide_border=true" alt="photon"/></a>
   <a href="https://github.com/XODpedro/minisql"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=minisql&theme=github_dark&hide_border=true" alt="minisql"/></a>
   <a href="https://github.com/XODpedro/pulse-test"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=pulse-test&theme=github_dark&hide_border=true" alt="Pulse Test"/></a>
 </p>
+
+### 📲 [LAN Drop](https://github.com/XODpedro/landrop): files between computers and phones over Wi-Fi
+
+Like AirDrop, but for Windows, macOS, Linux and any phone. No cloud, no cables, no accounts · Electron · releases built by GitHub Actions.
+
+- **Finds devices by itself** with small UDP broadcasts; drop files or whole folders on a device
+- **Nothing arrives until you accept**; files stream over HTTP into `.part` files and are only kept when every byte arrived
+- **Phone without an app:** scan the QR code; the phone sends photos and downloads files in the browser, protected by a fresh secret key
+- **Safe by default:** cleaned file names, no overwrites, nothing ever leaves your network
+
+<table>
+<tr>
+<td width="68%" valign="top"><a href="https://github.com/XODpedro/landrop"><img src="https://raw.githubusercontent.com/XODpedro/landrop/main/docs/desktop.png" width="100%" alt="LAN Drop desktop app"/></a></td>
+<td width="32%" valign="top"><a href="https://github.com/XODpedro/landrop"><img src="https://raw.githubusercontent.com/XODpedro/landrop/main/docs/phone.png" width="100%" alt="LAN Drop on a phone"/></a></td>
+</tr>
+</table>
 
 <table>
 <tr>
@@ -209,6 +226,7 @@ flowchart LR
 - [ ] **minisql**: B+tree indexes for range queries and subqueries
 - [ ] **Ponte**: multi-monitor support and audio
 - [ ] **Pulse Test**: code-signed builds and per-app bandwidth on Windows
+- [ ] **LAN Drop**: send to many devices at once and resume big transfers
 
 ---
 
