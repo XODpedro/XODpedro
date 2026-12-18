@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/XODpedro">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=2EA44F&center=true&vCenter=true&width=620&lines=I+build+web+apps+end+to+end;Node.js+%C2%B7+SQL+%C2%B7+C%2B%2B+%C2%B7+VHDL;Wrote+a+path+tracer+from+scratch;Wrote+a+SQL+engine+from+scratch;Built+my+own+remote+desktop+(WebRTC);Built+a+Wi-Fi+and+PC+benchmark+tool;Built+AirDrop+for+every+OS+and+phone;Mapped+my+disk+in+3D;Mapped+where+my+lag+starts" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=2EA44F&center=true&vCenter=true&width=620&lines=I+build+web+apps+end+to+end;Node.js+%C2%B7+SQL+%C2%B7+C%2B%2B+%C2%B7+VHDL;Wrote+a+path+tracer+from+scratch;Wrote+a+SQL+engine+from+scratch;Built+my+own+remote+desktop+(WebRTC);Built+a+Wi-Fi+and+PC+benchmark+tool;Built+AirDrop+for+every+OS+and+phone;Mapped+my+disk+in+3D;Mapped+where+my+lag+starts;Explained+my+own+PC+crashes" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -18,6 +18,10 @@
 ### 🔭 Open-source projects
 
 <p align="center">
+  <a href="https://github.com/XODpedro/crash-explainer"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=crash-explainer&theme=github_dark&hide_border=true" alt="Crash Explainer"/></a>
+  <a href="https://github.com/XODpedro/scrubber"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=scrubber&theme=github_dark&hide_border=true" alt="Screenshot Scrubber"/></a>
+  <a href="https://github.com/XODpedro/cablecheck"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=cablecheck&theme=github_dark&hide_border=true" alt="Cable Check"/></a>
+  <a href="https://github.com/XODpedro/wifi-walk"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=wifi-walk&theme=github_dark&hide_border=true" alt="Wi-Fi Walk"/></a>
   <a href="https://github.com/XODpedro/pulse-test"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=pulse-test&theme=github_dark&hide_border=true" alt="Pulse Test"/></a>
   <a href="https://github.com/XODpedro/diskscape"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=diskscape&theme=github_dark&hide_border=true" alt="DiskScape"/></a>
   <a href="https://github.com/XODpedro/landrop"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=landrop&theme=github_dark&hide_border=true" alt="LAN Drop"/></a>
@@ -25,6 +29,49 @@
   <a href="https://github.com/XODpedro/photon"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=photon&theme=github_dark&hide_border=true" alt="photon"/></a>
   <a href="https://github.com/XODpedro/minisql"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=minisql&theme=github_dark&hide_border=true" alt="minisql"/></a>
 </p>
+
+### 🧰 New: four small desktop tools (Windows · macOS · Linux)
+
+Electron apps in the same style, each with one job, plain-language answers and nothing sent anywhere.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 💥 [Crash Explainer](https://github.com/XODpedro/crash-explainer)
+Reads the Windows event logs (blue screens, sudden shutdowns, app and game crashes, GPU resets, WHEA and disk errors) and says **what happened and what to do**. Works on any Windows language by reading event IDs and data, not translated text.
+
+<a href="https://github.com/XODpedro/crash-explainer"><img src="https://raw.githubusercontent.com/XODpedro/crash-explainer/main/docs/windows-results.png" width="100%" alt="Crash Explainer"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+#### 🫥 [Screenshot Scrubber](https://github.com/XODpedro/scrubber)
+Local OCR (tesseract.js) finds emails, IPs, tokens, keys, cards, IBANs, paths with your user name and **QR codes**, and hides them with pixel blocks that can't be undone, all **offline**.
+
+<a href="https://github.com/XODpedro/scrubber"><img src="https://raw.githubusercontent.com/XODpedro/scrubber/main/docs/editor.png" width="100%" alt="Screenshot Scrubber"/></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🔌 [Cable Check](https://github.com/XODpedro/cablecheck)
+Is your charger or cable lying to you? Measures the power that really reaches the laptop (WMI on Windows, the negotiated USB-C PD contract on Mac) and points at the bottleneck.
+
+<a href="https://github.com/XODpedro/cablecheck"><img src="https://raw.githubusercontent.com/XODpedro/cablecheck/main/docs/demo-result.png" width="100%" alt="Cable Check"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+#### 🚶 [Wi-Fi Walk](https://github.com/XODpedro/wifi-walk)
+A Wi-Fi heatmap of your home: walk with your phone (no app, a page served by the PC), tap where you are, and it measures real latency and throughput over WebSocket and HTTP. The map fills in live.
+
+<a href="https://github.com/XODpedro/wifi-walk"><img src="https://raw.githubusercontent.com/XODpedro/wifi-walk/main/docs/desktop.png" width="100%" alt="Wi-Fi Walk"/></a>
+
+</td>
+</tr>
+</table>
 
 ### 📡 [Pulse Test](https://github.com/XODpedro/pulse-test): network diagnosis, Lag Map + PC benchmark
 
