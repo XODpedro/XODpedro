@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/XODpedro">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=2EA44F&center=true&vCenter=true&width=620&lines=I+build+web+apps+end+to+end;Node.js+%C2%B7+SQL+%C2%B7+C%2B%2B+%C2%B7+VHDL;Wrote+a+path+tracer+from+scratch;Wrote+a+SQL+engine+from+scratch;Built+my+own+remote+desktop+(WebRTC);Built+a+Wi-Fi+and+PC+benchmark+tool;Built+AirDrop+for+every+OS+and+phone" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=2EA44F&center=true&vCenter=true&width=620&lines=I+build+web+apps+end+to+end;Node.js+%C2%B7+SQL+%C2%B7+C%2B%2B+%C2%B7+VHDL;Wrote+a+path+tracer+from+scratch;Wrote+a+SQL+engine+from+scratch;Built+my+own+remote+desktop+(WebRTC);Built+a+Wi-Fi+and+PC+benchmark+tool;Built+AirDrop+for+every+OS+and+phone;Mapped+my+disk+in+3D" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -18,12 +18,24 @@
 ### 🔭 Open-source projects
 
 <p align="center">
+  <a href="https://github.com/XODpedro/diskscape"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=diskscape&theme=github_dark&hide_border=true" alt="DiskScape"/></a>
   <a href="https://github.com/XODpedro/landrop"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=landrop&theme=github_dark&hide_border=true" alt="LAN Drop"/></a>
   <a href="https://github.com/XODpedro/Ponte"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=Ponte&theme=github_dark&hide_border=true" alt="Ponte"/></a>
   <a href="https://github.com/XODpedro/photon"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=photon&theme=github_dark&hide_border=true" alt="photon"/></a>
   <a href="https://github.com/XODpedro/minisql"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=minisql&theme=github_dark&hide_border=true" alt="minisql"/></a>
   <a href="https://github.com/XODpedro/pulse-test"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=pulse-test&theme=github_dark&hide_border=true" alt="Pulse Test"/></a>
 </p>
+
+### 🧊 [DiskScape](https://github.com/XODpedro/diskscape): see where your disk space went, in 3D
+
+Every folder is a block: the bigger and redder, the more space it eats. Click a block to open it · Electron + three.js · Windows, macOS, Linux.
+
+- **Fast scanner** in a worker thread with limited parallel I/O: 412,000 files on a 476 GB drive in 41 s
+- **3D squarified treemap**: size sets the area and height, colour shows the share (red → green), plus a block for free space
+- **"Safe to clean"** finds caches, temp folders, `node_modules` and old installers; nothing is deleted without asking, and only to the trash
+- **Fully offline:** every network request from the window is blocked
+
+<a href="https://github.com/XODpedro/diskscape"><img src="https://raw.githubusercontent.com/XODpedro/diskscape/main/docs/windows-3d.png" width="100%" alt="DiskScape on a Windows drive"/></a>
 
 ### 📲 [LAN Drop](https://github.com/XODpedro/landrop): files between computers and phones over Wi-Fi
 
@@ -227,6 +239,7 @@ flowchart LR
 - [ ] **Ponte**: multi-monitor support and audio
 - [ ] **Pulse Test**: code-signed builds and per-app bandwidth on Windows
 - [ ] **LAN Drop**: send to many devices at once and resume big transfers
+- [ ] **DiskScape**: compare two scans to see what grew
 
 ---
 
