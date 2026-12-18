@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/XODpedro">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=2EA44F&center=true&vCenter=true&width=620&lines=I+build+web+apps+end+to+end;Node.js+%C2%B7+SQL+%C2%B7+C%2B%2B+%C2%B7+VHDL;Wrote+a+path+tracer+from+scratch;Wrote+a+SQL+engine+from+scratch;Built+my+own+remote+desktop+(WebRTC);Built+a+Wi-Fi+and+PC+benchmark+tool;Built+AirDrop+for+every+OS+and+phone;Mapped+my+disk+in+3D" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=2EA44F&center=true&vCenter=true&width=620&lines=I+build+web+apps+end+to+end;Node.js+%C2%B7+SQL+%C2%B7+C%2B%2B+%C2%B7+VHDL;Wrote+a+path+tracer+from+scratch;Wrote+a+SQL+engine+from+scratch;Built+my+own+remote+desktop+(WebRTC);Built+a+Wi-Fi+and+PC+benchmark+tool;Built+AirDrop+for+every+OS+and+phone;Mapped+my+disk+in+3D;Mapped+where+my+lag+starts" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -18,13 +18,60 @@
 ### 🔭 Open-source projects
 
 <p align="center">
+  <a href="https://github.com/XODpedro/pulse-test"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=pulse-test&theme=github_dark&hide_border=true" alt="Pulse Test"/></a>
   <a href="https://github.com/XODpedro/diskscape"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=diskscape&theme=github_dark&hide_border=true" alt="DiskScape"/></a>
   <a href="https://github.com/XODpedro/landrop"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=landrop&theme=github_dark&hide_border=true" alt="LAN Drop"/></a>
   <a href="https://github.com/XODpedro/Ponte"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=Ponte&theme=github_dark&hide_border=true" alt="Ponte"/></a>
   <a href="https://github.com/XODpedro/photon"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=photon&theme=github_dark&hide_border=true" alt="photon"/></a>
   <a href="https://github.com/XODpedro/minisql"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=minisql&theme=github_dark&hide_border=true" alt="minisql"/></a>
-  <a href="https://github.com/XODpedro/pulse-test"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=pulse-test&theme=github_dark&hide_border=true" alt="Pulse Test"/></a>
 </p>
+
+### 📡 [Pulse Test](https://github.com/XODpedro/pulse-test): network diagnosis, Lag Map + PC benchmark
+
+A desktop app for Windows, macOS and Linux (Electron) with three tools, one button each. No admin rights, no accounts, no tracking · releases built by GitHub Actions.
+
+#### 🗺️ Lag Map (new in v0.2.0)
+Follows the route to a game server **router by router** and draws it on a world map, so you see **where** the lag starts.
+
+- System `tracert` / `traceroute` + parallel pings to every hop (TCP for servers that ignore pings), router locations and owners from IP registries
+- Judges each stretch against **physics**: light in fibre needs ~1 ms per 100 km there and back, so only delay beyond the distance counts as lag
+- Doesn't blame routers that are just slow to answer pings, treats private hops after the ISP as **inside the provider**, and drops router locations that are physically impossible (faster than light from you)
+
+<a href="https://github.com/XODpedro/pulse-test"><img src="https://raw.githubusercontent.com/XODpedro/pulse-test/main/docs/lagmap-us.png" width="49%" alt="Lag Map: Madeira to Virginia"/></a>
+<a href="https://github.com/XODpedro/pulse-test"><img src="https://raw.githubusercontent.com/XODpedro/pulse-test/main/docs/lagmap-hops.png" width="49%" alt="Lag Map: every router on the way"/></a>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🌐 Network test
+Tells you **what** is making your connection lag, not just how fast it is.
+
+- Signal, band, channel and nearby networks from the OS (`netsh`, `system_profiler`, `nmcli`), plus the least crowded channel
+- Latency split into **PC → router** and **router → internet**: your Wi-Fi or your provider?
+- **Bufferbloat** (ping while the line is busy) and apps using bandwidth in the background
+
+</td>
+<td width="50%" valign="top">
+
+#### 🖥️ PC benchmark
+Measures the machine and gives one score (1000 = typical recent laptop).
+
+- **CPU** single and multi-core, run in worker threads
+- **Memory** bandwidth
+- **Disk** sequential write and 4K random IOPS
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/XODpedro/pulse-test"><img src="https://raw.githubusercontent.com/XODpedro/pulse-test/main/docs/windows-network.png" width="100%" alt="Pulse Test network diagnosis"/></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/XODpedro/pulse-test"><img src="https://raw.githubusercontent.com/XODpedro/pulse-test/main/docs/windows-computer.png" width="100%" alt="Pulse Test PC benchmark"/></a>
+</td>
+</tr>
+</table>
 
 ### 🧊 [DiskScape](https://github.com/XODpedro/diskscape): see where your disk space went, in 3D
 
@@ -119,43 +166,6 @@ flowchart LR
 - **Hardening:** tokens are stored only as hashes, code guessing is rate-limited, and the Mac shows a notification when a session starts.
 - **Trackpad-style gestures** on the phone: move, click, drag, right click, scroll, pinch zoom and modifier keys.
 
-### 📡 [Pulse Test](https://github.com/XODpedro/pulse-test): network diagnosis + PC benchmark
-
-A desktop app for Windows, macOS and Linux (Electron) with two tools, one button each. No admin rights, no accounts, no tracking · releases built by GitHub Actions.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### 🌐 Network test
-Tells you **what** is making your connection lag, not just how fast it is.
-
-- Signal, band, channel and nearby networks from the OS (`netsh`, `system_profiler`, `nmcli`), plus the least crowded channel
-- Latency split into **PC → router** and **router → internet**: your Wi-Fi or your provider?
-- **Bufferbloat** (ping while the line is busy) and apps using bandwidth in the background
-
-</td>
-<td width="50%" valign="top">
-
-#### 🖥️ PC benchmark
-Measures the machine and gives one score (1000 = typical recent laptop).
-
-- **CPU** single and multi-core, run in worker threads
-- **Memory** bandwidth
-- **Disk** sequential write and 4K random IOPS
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/XODpedro/pulse-test"><img src="https://raw.githubusercontent.com/XODpedro/pulse-test/main/docs/windows-network.png" width="100%" alt="Pulse Test network diagnosis"/></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/XODpedro/pulse-test"><img src="https://raw.githubusercontent.com/XODpedro/pulse-test/main/docs/windows-computer.png" width="100%" alt="Pulse Test PC benchmark"/></a>
-</td>
-</tr>
-</table>
-
 ### 🏗️ Private work: architecture
 
 <details>
@@ -238,7 +248,7 @@ flowchart LR
 - [ ] **photon**: multiple importance sampling and OBJ mesh loading
 - [ ] **minisql**: B+tree indexes for range queries and subqueries
 - [ ] **Ponte**: multi-monitor support and audio
-- [ ] **Pulse Test**: code-signed builds and per-app bandwidth on Windows
+- [ ] **Pulse Test**: code-signed builds, per-app bandwidth on Windows, and Lag Map reading city codes from router names
 - [ ] **LAN Drop**: send to many devices at once and resume big transfers
 - [ ] **DiskScape**: compare two scans to see what grew
 
