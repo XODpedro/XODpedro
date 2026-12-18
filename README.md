@@ -44,6 +44,7 @@ Like AirDrop, but for Windows, macOS, Linux and any phone. No cloud, no cables, 
 - **Finds devices by itself** with small UDP broadcasts; drop files or whole folders on a device
 - **Nothing arrives until you accept**; files stream over HTTP into `.part` files and are only kept when every byte arrived
 - **Phone without an app:** scan the QR code; the phone sends photos and downloads files in the browser, protected by a fresh secret key
+- **Beats client isolation:** on Windows it can turn on the PC's own Wi-Fi hotspot through the WinRT tethering API, so the phone still connects
 - **Safe by default:** cleaned file names, no overwrites, nothing ever leaves your network
 
 <table>
