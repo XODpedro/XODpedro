@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/XODpedro">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=2EA44F&center=true&vCenter=true&width=620&lines=I+build+web+apps+end+to+end;Node.js+%C2%B7+SQL+%C2%B7+C%2B%2B+%C2%B7+VHDL;Wrote+a+path+tracer+from+scratch;Wrote+a+SQL+engine+from+scratch;Built+my+own+remote+desktop+(WebRTC);Built+a+Wi-Fi+and+PC+benchmark+tool;Built+AirDrop+for+every+OS+and+phone;Mapped+my+disk+in+3D;Mapped+where+my+lag+starts;Explained+my+own+PC+crashes" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=2EA44F&center=true&vCenter=true&width=620&lines=I+build+web+apps+end+to+end;Node.js+%C2%B7+SQL+%C2%B7+C%2B%2B+%C2%B7+VHDL;Wrote+a+path+tracer+from+scratch;Wrote+a+SQL+engine+from+scratch;Built+my+own+remote+desktop+(WebRTC);Built+a+Wi-Fi+and+PC+benchmark+tool;Built+AirDrop+for+every+OS+and+phone;Mapped+my+disk+in+3D;Mapped+where+my+lag+starts;Explained+my+own+PC+crashes;Built+a+PC+check+for+game+servers" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -14,6 +14,23 @@
 </p>
 
 ---
+
+### 🛡️ [Fair Check](https://github.com/XODpedro/faircheck-download): a PC check for game servers
+
+Reads the records Windows already keeps, lists what ran and what was erased, and explains each finding with its innocent reasons too. Windows app + web panel + Discord bot · free download, source not public for now.
+
+- **Forensics without a driver:** own parsers for Prefetch, Amcache, the NTFS change journal and the SRUM database (ESE format), so deleted programs still show up
+- **End-to-end encrypted reports:** ECDH P-256 + AES-256-GCM. The report is encrypted on the player's PC and opened in the checker's browser; the server can't read it
+- **Panel on Cloudflare Workers + D1:** one-time PINs, live progress, roles, team rules, share links and view-only screen viewing over WebRTC
+- **Discord bot with no server of its own:** signed interactions, `/pin`, results in the channel you choose and decision buttons
+- **Consent first:** the player sees who is asking and what is read, and nothing runs before they agree
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/XODpedro/faircheck-download"><img src="https://raw.githubusercontent.com/XODpedro/faircheck-download/main/docs/findings.png" width="100%" alt="Fair Check findings"/></a></td>
+<td width="50%" valign="top"><a href="https://github.com/XODpedro/faircheck-download"><img src="https://raw.githubusercontent.com/XODpedro/faircheck-download/main/docs/panel-scans.png" width="100%" alt="Fair Check panel"/></a></td>
+</tr>
+</table>
 
 ### 🔭 Open-source projects
 
@@ -30,7 +47,7 @@
   <a href="https://github.com/XODpedro/minisql"><img src="https://github-readme-stats.vercel.app/api/pin/?username=XODpedro&repo=minisql&theme=github_dark&hide_border=true" alt="minisql"/></a>
 </p>
 
-### 🧰 New: four small desktop tools (Windows · macOS · Linux)
+### 🧰 Four small desktop tools (Windows · macOS · Linux)
 
 Electron apps in the same style, each with one job, plain-language answers and nothing sent anywhere.
 
